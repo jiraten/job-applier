@@ -1,0 +1,13 @@
+[project]
+name = "job-applier"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "fastapi>=0.136.1",
+    "httpx>=0.28.1",
+    "python-jobspy>=1.1.82",
+    "uvicorn>=0.47.0",
+]
